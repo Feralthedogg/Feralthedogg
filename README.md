@@ -94,13 +94,3 @@
     />
   </a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/Feralthedogg">
-    <img
-      width="92%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=Feralthedogg&theme=react-dark&bg_color=20232a&hide_border=true&line=58A6FF&color=FFFFFF&title_color=58A6FF&point=FFFFFF"
-      alt="Feralthedogg's Contribution Graph"
-    />
-  </a>
-</p>
